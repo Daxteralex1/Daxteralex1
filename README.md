@@ -11,7 +11,7 @@ I am an economist with a strong quantitative background, specializing in transla
 I thrive on a problem-solving mindset. Just as I enjoy Do-It-Yourself (DIY) projects in my free time—taking apart, repairing, and optimizing electronics—I bring that same hands-on curiosity to "dissect" complex analytical challenges, write efficient code, and build data solutions from the ground up.
 
 ### 🛠️ Tech Stack & Tools
-* **Languages & Software:** R (RStudio), SQL, STATA, EViews.
+* **Languages & Software:** R (RStudio), SQL, STATA.
 * **Visualization & Reporting:** Advanced Excel, Power BI (Active learning).
 * **Methodologies:** Panel Data Models, Microeconometrics (LOGIT), Spatial Econometrics, Data Cleaning & Preprocessing.
 * **Workflow:** Prompt Engineering & AI-assisted code optimization.
